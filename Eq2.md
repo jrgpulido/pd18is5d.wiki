@@ -1,1 +1,1 @@
-Welcome
+Se ha realizado hasta el momento la base de datos y se subió a la nube, así como tal se instalo el servidor web.
