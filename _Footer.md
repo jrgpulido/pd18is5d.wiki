@@ -1,0 +1,2 @@
+Introducción:
+Nuestro equipo hasta el momento hemos realizado la base de datos, así como tal la subimos a la nube que nosotros elegimos que es heroku, también en base de datos realizamos las tablas correspondientes a los repositorios. El siguiente ejercicio era instalar webContainer, la siguiente actividades fue hacer la webapp on webContainer e instalar dbContainer. Así como también se nos pidió descargar un un servidor y en nuestro caso fue trucar.
