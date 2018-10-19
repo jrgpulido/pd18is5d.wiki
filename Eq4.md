@@ -1,1 +1,1 @@
-Welcome
+Se ha realizado la base de datos, creado los script para las tablas y algunas interacciones de las interfaces y teminadas las vistas principales como login, registro y menu principal.
